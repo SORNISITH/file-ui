@@ -1,0 +1,14 @@
+/* a wall of pictures, the upload field is the first tile */
+:root { --width: 80rem; --bg: light-dark(#e6e4ea, #221a26); --text: light-dark(#2a1c2e, #f0e9f2); --muted: light-dark(#6a5c6e, #b7a8bc); --line: light-dark(#b9b0be, #57465d); --primary: light-dark(#6b2458, #f0a6d6); --on-primary: light-dark(#fff, #2a1c2e); --radius: 99px; --tile: 13rem; }
+#signed-in { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--tile)), 1fr)); gap: 1.5rem 1rem; align-items: start; }
+#files { display: contents; }
+#uploads { grid-column: 1 / -1; order: -1; }
+#uploads:empty { display: none; }
+#drop { display: grid; align-content: center; justify-items: start; gap: .75rem; min-height: var(--tile); padding: 1.25rem; background: var(--primary); color: var(--on-primary); --focus: currentColor; --muted: currentColor; }
+#drop .btn { background: var(--on-primary); border-color: var(--on-primary); color: var(--primary); }
+.check { accent-color: var(--on-primary); }
+#files .thumb { height: var(--tile); font-size: 1.5rem; }
+#files li { display: grid; gap: .375rem; }
+.actions { margin-left: -.5rem; }
+.actions button { border-color: transparent; text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 480px) { :root { --tile: 9.5rem; } }

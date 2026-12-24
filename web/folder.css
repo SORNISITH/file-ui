@@ -1,0 +1,15 @@
+/* a paper folder: tab with the title, sheets inside */
+:root { --width: 54rem; --bg: light-dark(#eceff4, #161d2b); --text: light-dark(#14233f, #e9eefa); --muted: light-dark(#4d5d7c, #a9b7d3); --line: light-dark(#aebddb, #4a5f8c); --primary: light-dark(#14233f, #a9c6fa); --on-primary: light-dark(#fff, #14233f); --folder: light-dark(#92b4ec, #2f4a7d); --paper: light-dark(#fff, #1f2a40); --sheet: light-dark(#e4eaf5, #c9d5ea); --radius: 3px; }
+main > .top { align-items: end; margin: 0; }
+h1 { position: relative; font-size: 1.25rem; padding: .75rem 2.75rem .5rem 1.5rem; background: var(--folder); border-radius: 10px 0 0; clip-path: polygon(0 0, calc(100% - 1.75rem) 0, 100% 100%, 0 100%); }
+main > .top a { padding-bottom: .5rem; }
+#signed-in, #login { margin: 0; padding: 1.5rem; background: var(--folder); border-radius: 0 10px 10px; }
+.note { padding: 1rem 1.5rem 0; margin: 0; background: var(--folder); }
+.note:not([hidden]) + #login + #signed-in { border-radius: 0 0 10px 10px; }
+#drop { display: flex; flex-wrap: wrap; align-items: center; gap: .625rem 1.25rem; margin-bottom: 1.25rem; }
+#drop .muted, #empty { color: inherit; }
+#limit { flex-basis: 100%; }
+#files li, #uploads li { padding: .75rem 1rem; background: var(--paper); border-radius: 2px; margin-bottom: .375rem; }
+#files li { display: grid; grid-template-columns: 2.25rem 1fr auto; align-items: center; gap: .25rem 1rem; }
+#files .thumb { width: 2.25rem; height: 2.875rem; font-size: .625rem; clip-path: polygon(0 0, 72% 0, 100% 22%, 100% 100%, 0 100%); }
+@media (max-width: 560px) { #signed-in { padding: .75rem; } .actions { grid-column: 2; } }

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="{{.Theme}}" style="--scale:{{.Scale}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{.Title}}</title>
+<link rel="stylesheet" href="{{.Base}}/page.css">
+<link rel="stylesheet" href="{{.Base}}/{{.Style}}.css">
+{{if .CSS}}<style>{{.CSS}}</style>{{end}}
+</head>
+<body>
+<main id="app" data-api="{{.API}}" data-max="{{.MaxSize}}">
+  <div class="top"><h1>{{.Title}}</h1><a href="{{.HomeURL}}">Back</a></div>
+  <p id="note" class="note" role="status" hidden></p>
+  <p id="login" hidden>You are signed out. {{if .LoginURL}}<a class="btn primary" href="{{.LoginURL}}">Sign in</a>{{end}}</p>
+  <div id="signed-in" hidden>
+    <form id="drop">
+      <p>Drop files anywhere on this page</p>
+      <label class="btn primary">Choose files<input id="pick" type="file" multiple accept="{{.Accept}}"></label>
+      <label class="check"><input id="public" type="checkbox"> Anyone with the link can open them</label>
+      <p class="muted" id="limit"></p>
+    </form>
+    <ul id="uploads" aria-label="Uploads"></ul>
+    <ul id="files" aria-label="Files"></ul>
+    <p id="empty" class="muted" hidden>No files yet. Add your first one.</p>
+  </div>
+</main>
+<script type="module" src="{{.Base}}/page.js"></script>
+</body>
+</html>

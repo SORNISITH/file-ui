@@ -1,0 +1,9 @@
+/* compact lines, the upload bar stays on top */
+:root { --bg: light-dark(#fff, #14201c); --text: light-dark(#17231f, #e4ece8); --muted: light-dark(#5b6b65, #9db0a8); --line: light-dark(#cfd9d5, #35473f); --primary: light-dark(#0f5a43, #8fd8bb); --on-primary: light-dark(#fff, #0c1f18); --tint: light-dark(#e6f1ec, #1c3029); --sheet: light-dark(#dfe7e3, #cfdad5); }
+#drop { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; padding: .875rem 1rem; background: var(--tint); }
+#limit { flex-basis: 100%; }
+#files { margin-top: 1rem; }
+#files li { display: grid; grid-template-columns: 2.5rem 1fr auto; align-items: center; gap: .25rem 1rem; padding: .625rem 1rem; border-bottom: 1px solid var(--line); }
+#files .thumb { width: 2.5rem; height: 2.5rem; border-radius: 3px; }
+.actions button { border-color: transparent; }
+@media (max-width: 560px) { #files li { padding-inline: 0; } .actions { grid-column: 2; margin-left: -.5rem; } }
