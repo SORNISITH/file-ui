@@ -1,4 +1,4 @@
-:root { color-scheme: light dark; --danger: light-dark(#b3261e, #ff8a80); --ok: light-dark(#17693a, #7bd99a); --radius: 4px; --font: "Segoe UI Variable Text", "Avenir Next", "Noto Sans", Ubuntu, Cantarell, sans-serif; --display: var(--font); }
+:root{color-scheme:var(--nz-scheme,light dark);--bg:var(--nz-bg,light-dark(#f2f2f2,#14171b));--text:var(--nz-text,light-dark(#222,#dfe3e8));--muted:var(--nz-muted,light-dark(#636363,#9ba4ae));--line:var(--nz-line,light-dark(#c8c8c8,#3d444d));--primary:var(--nz-primary,light-dark(#1f5fa8,#7db7f2));--on-primary:var(--nz-on-primary,light-dark(#fff,#08213a));--panel:var(--nz-panel,light-dark(#fff,#1c2025));--sheet:var(--nz-head,light-dark(#e9e9e9,#272c33));--danger:var(--nz-bad,light-dark(#c0392b,#ff8f82));--ok:var(--nz-good,light-dark(#1a7f37,#62cf7f));--radius:var(--nz-round,0);--font:var(--nz-font,Iosevka,"Iosevka Term",ui-monospace,Menlo,Consolas,"Noto Sans Khmer",monospace);--display:var(--font);--gap:var(--nz-gap,12px)}
 :root[data-theme=light] { color-scheme: light; }
 :root[data-theme=dark] { color-scheme: dark; }
 @media (min-width: 1000px) { :root { font-size: calc(100% * var(--scale, 1)); } }
@@ -13,7 +13,7 @@ h2 { font-size: 1.125rem; }
 a { color: inherit; text-underline-offset: .2em; text-decoration-color: var(--line); }
 a:hover { text-decoration-color: currentColor; }
 .muted { color: var(--muted); }
-button, .btn { display: inline-block; font: inherit; font-weight: 600; padding: .4375rem .875rem; border: 1px solid var(--line); border-radius: var(--radius); background: transparent; color: inherit; cursor: pointer; text-align: center; text-decoration: none; }
+button, .btn { display: inline-block; font: inherit; font-weight: 600; padding: .4375rem .875rem; border: var(--nz-border,1px solid var(--line)); border-radius: var(--radius); background: transparent; color: inherit; cursor: pointer; text-align: center; text-decoration: none; }
 button:hover:not(:disabled) { border-color: currentColor; }
 button:disabled { opacity: .6; cursor: default; }
 .primary { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
@@ -29,7 +29,7 @@ button:disabled { opacity: .6; cursor: default; }
 #limit { font-size: .8125rem; }
 .over #drop { outline: 3px solid var(--primary); outline-offset: 4px; }
 ul { list-style: none; margin: 0; padding: 0; }
-.thumb { display: grid; place-items: center; overflow: hidden; background: var(--sheet, #fff); color: #4a5257; font-size: .75rem; font-weight: 700; text-decoration: none; }
+.thumb { display: grid; place-items: center; overflow: hidden; background: var(--sheet, #fff); color: var(--muted); font-size: .75rem; font-weight: 700; text-decoration: none; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .name { min-width: 0; overflow-wrap: anywhere; }
 .name a { font-weight: 600; }
@@ -42,3 +42,4 @@ ul { list-style: none; margin: 0; padding: 0; }
 progress { flex: 1 1 10rem; height: .5rem; accent-color: var(--primary); }
 /* phones cannot drop files */
 @media (hover: none) { #drop p:first-child { display: none; } }
+[data-card] main { max-width: none; padding: 0; }

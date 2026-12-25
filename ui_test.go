@@ -35,9 +35,12 @@ func TestPage(t *testing.T) {
 		if _, page := get(alone, "/files"); !strings.Contains(page, "/files/"+style+".css") || !strings.Contains(page, `data-theme="dark"`) {
 			t.Errorf("%s: wrong page", style)
 		}
-		if code, css := get(alone, "/files/"+style+".css"); code != 200 || !strings.Contains(css, "--bg:") {
+		if code, css := get(alone, "/files/"+style+".css"); code != 200 || !strings.Contains(css, "var(--") {
 			t.Errorf("%s.css = %d", style, code)
 		}
+	}
+	if _, css := get(mounted, "/f/ui/page.css"); !strings.Contains(css, "--bg:var(--nz-bg,") {
+		t.Error("page.css does not follow the theme")
 	}
 	for file, want := range map[string]int{"page.js": 200, "page.css": 200, "page.html": 404, "x.css": 404, ".css": 404} {
 		if code, _ := get(mounted, "/f/ui/"+file); code != want {

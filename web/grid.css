@@ -1,5 +1,5 @@
 /* a wall of pictures, the upload field is the first tile */
-:root { --width: 80rem; --bg: light-dark(#e6e4ea, #221a26); --text: light-dark(#2a1c2e, #f0e9f2); --muted: light-dark(#6a5c6e, #b7a8bc); --line: light-dark(#b9b0be, #57465d); --primary: light-dark(#6b2458, #f0a6d6); --on-primary: light-dark(#fff, #2a1c2e); --radius: 99px; --tile: 13rem; }
+:root{--width:80rem;--tile:13rem}
 #signed-in { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--tile)), 1fr)); gap: 1.5rem 1rem; align-items: start; }
 #files { display: contents; }
 #uploads { grid-column: 1 / -1; order: -1; }

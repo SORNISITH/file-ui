@@ -1,9 +1,9 @@
 /* photo strips on a light table */
-:root { --width: 76rem; --bg: light-dark(#dfe4e4, #3a4142); --text: light-dark(#1d2324, #f1f4f4); --muted: light-dark(#535d5f, #bdc7c8); --line: light-dark(#98a4a6, #78868a); --primary: light-dark(#b81d33, #ff9aa5); --on-primary: light-dark(#fff, #33070d); --radius: 2px; --film: #17191a; }
+:root{--width:76rem;--film:#17191a}
 #drop { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; padding: 0 0 1.5rem; }
 #files { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); row-gap: 1.75rem; }
 #files li { display: flex; flex-direction: column; color: #eef1f1; background: var(--film); --muted: #b3bcbd; --ok: #8fe0ab; --line: #59605f; --focus: #fff; padding: 1.5rem .375rem; background-image: repeating-linear-gradient(90deg, #0000 0 .4rem, var(--bg) .4rem 1rem, #0000 1rem 1.25rem), repeating-linear-gradient(90deg, #0000 0 .4rem, var(--bg) .4rem 1rem, #0000 1rem 1.25rem); background-size: 100% .625rem; background-position: 0 .4375rem, 0 calc(100% - .4375rem); background-repeat: no-repeat; }
-#files .thumb { height: 10rem; border-radius: 3px; font-size: 1.5rem; --sheet: #cdd4d4; }
+#files .thumb { height: 10rem; border-radius: var(--nz-round,0); font-size: 1.5rem; --sheet: #cdd4d4; }
 #files .name { flex: 1; padding: .5rem .5rem .25rem; }
 #files .actions { padding: 0 .25rem .375rem; }
 .actions button { border-color: transparent; }
