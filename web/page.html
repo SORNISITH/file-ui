@@ -10,10 +10,10 @@
 </head>
 <body>
 <main id="app" data-api="{{.API}}" data-max="{{.MaxSize}}">
-  <div class="top"><h1>{{.Title}}</h1><a href="{{.HomeURL}}">Back</a></div>
-  <p id="note" class="note" role="status" hidden></p>
-  <p id="login" hidden>You are signed out. {{if .LoginURL}}<a class="btn primary" href="{{.LoginURL}}">Sign in</a>{{end}}</p>
-  <div id="signed-in" hidden>
+  <div part="title" class="top"><h1>{{.Title}}</h1><a href="{{.HomeURL}}">Back</a></div>
+  <p part="message" id="note" class="note" role="status" hidden></p>
+  <p part="login" id="login" hidden>You are signed out. {{if .LoginURL}}<a class="btn primary" href="{{.LoginURL}}">Sign in</a>{{end}}</p>
+  <div part="files" id="signed-in" hidden>
     <form id="drop">
       <p>Drop files anywhere on this page</p>
       <label class="btn primary">Choose files<input id="pick" type="file" multiple accept="{{.Accept}}"></label>
