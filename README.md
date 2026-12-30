@@ -1,5 +1,7 @@
 # file-ui: Upload page for Go
 
+**[Example](https://sornisith.github.io/example/file-ui)**
+
 A ready page to upload, open, share and delete files, in five styles. It talks to the API of `file-api`. Use it alone in a Gin app or let `file-api` mount it.
 
 ![file-ui](screenshot.png)
