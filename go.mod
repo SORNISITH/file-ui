@@ -2,7 +2,10 @@ module github.com/SORNISITH/file-ui
 
 go 1.27.5
 
-require github.com/gin-gonic/gin v1.12.0
+require (
+	github.com/SORNISITH/theme-ui v0.3.0
+	github.com/gin-gonic/gin v1.12.0
+)
 
 require (
 	github.com/bytedance/gopkg v0.1.3 // indirect
